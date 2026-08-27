@@ -1,7 +1,7 @@
 ## Hi there 👋,i'm Ankita Barman
 
 ## 🌱 About Me
-- I'm a B.Tech 2nd Year student in *Electronics and Communication Engineering*.  
+- I'm a B.Tech 3rd Year student in *Electronics and Communication Engineering*.  
 - Passionate about *coding, technology, and learning new skills*.  
 - Currently learning *Git, GitHub, C, Python, and Data Structures*.
 
